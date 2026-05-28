@@ -2,7 +2,7 @@
 
 Quantitative analysis of social, environmental and territorial indicators
 for municipalities in the Brazilian Legal Amazon, using the Amazon Social
-Progress Index (IPS Amazônia) microdata.
+Progress Index (IPS Amazônia)
 
 ## Table of Contents / Sumário
 
