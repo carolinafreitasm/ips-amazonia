@@ -524,6 +524,3 @@ PUCRS Online
 [![GitHub](https://img.shields.io/badge/GitHub-carolinafreitasm-181717?logo=github)](https://github.com/carolinafreitasm)
 
 ---
-
-*Projeto desenvolvido para portfólio acadêmico e profissional em
-econometria aplicada, análise regional e desenvolvimento territorial.*
