@@ -3,7 +3,7 @@ data/raw/
 data/processed/
 
 # Outputs — reproduzíveis via pipeline
-outputs/
+
 
 # R temporários
 .Rhistory
